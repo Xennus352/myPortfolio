@@ -53,10 +53,14 @@ export const metadata: Metadata = {
   description:
     "Official portfolio of Soe Moe Kyaw (soemoekyaw / Xennus) — UNITECH Hackathon 2026 Champion & Creative Full-Stack / 3D Web Developer from University of Computer Studies, Taungoo (UCSTGO), building Next.js, Three.js, GSAP, Supabase & React Native apps.",
   keywords: [
-    "soemoekyaw",
     "Soe Moe Kyaw",
+    "soe moe kyaw",
+    "soemoekyaw",
+    "SoeMoeKyaw",
+    "Soe Moe Kyaw portfolio",
     "soemoekyaw.vercel.app",
     "soemoekyaw portfolio",
+    "စိုးမိုးကျော်",
     "Xennus",
     "Xennus352",
     "SMK",
@@ -108,7 +112,7 @@ export const metadata: Metadata = {
     creator: "@Xennus352",
   },
   verification: {
-    google: "0qzzE9lVJQ6epo6LQpnzF8TSt5qSHycXKwy8XpLiHIo",
+    google: "UwflXEfrr1YtodzrOwJrlT8zA5daY_DIwbBugWFiIj0",
   },
 };
 

@@ -32,7 +32,7 @@ const notoMyanmar = Noto_Sans_Myanmar({
 });
 
 const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://soemoekyaw.dev"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://soemoekyaw.vercel.app"
 ).replace(/\/$/, "");
 
 export const viewport: Viewport = {
@@ -47,13 +47,16 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Soe Moe Kyaw (Xennus) — Creative Full-Stack & 3D Developer",
-    template: "%s | Soe Moe Kyaw (Xennus)",
+    default: "Soe Moe Kyaw (soemoekyaw) — Creative Full-Stack & 3D Developer",
+    template: "%s | Soe Moe Kyaw (soemoekyaw)",
   },
   description:
-    "Interactive MacBook Pro M6 portfolio of Soe Moe Kyaw (Xennus) — UNITECH Hackathon 2026 Champion & Creative Full-Stack / 3D Web Developer from University of Computer Studies, Taungoo (UCSTGO), crafting Next.js, Three.js, GSAP, Supabase & React Native experiences.",
+    "Official portfolio of Soe Moe Kyaw (soemoekyaw / Xennus) — UNITECH Hackathon 2026 Champion & Creative Full-Stack / 3D Web Developer from University of Computer Studies, Taungoo (UCSTGO), building Next.js, Three.js, GSAP, Supabase & React Native apps.",
   keywords: [
+    "soemoekyaw",
     "Soe Moe Kyaw",
+    "soemoekyaw.vercel.app",
+    "soemoekyaw portfolio",
     "Xennus",
     "Xennus352",
     "SMK",
@@ -116,7 +119,7 @@ const structuredData = {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
       name: "Soe Moe Kyaw",
-      alternateName: ["Xennus", "Xennus352", "SMK", "စိုးမိုးကျော်"],
+      alternateName: ["soemoekyaw", "Xennus", "Xennus352", "SMK", "စိုးမိုးကျော်"],
       url: siteUrl,
       email: "mailto:xennus.dev@gmail.com",
       jobTitle: "Creative Full-Stack & 3D Web Developer",
